@@ -16,3 +16,4 @@
 - [ ] Confirm country/region and installed build from reliable evidence.
 - [ ] Ask authorized service about data-preserving diagnosis.
 - [ ] Design a cross-platform read-only audit with redaction and package metadata checks.
+- [ ] Recheck the linked Tanzanite upstream review when new device-tree or firmware commits land; treat source commits as research only until a full package and recovery path are verified.
