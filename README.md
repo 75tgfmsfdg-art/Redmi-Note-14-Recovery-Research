@@ -24,6 +24,7 @@ Keep device identifiers, personal reports, credentials, recovery keys, account d
 - [Xiaomi official support](https://www.mi.com/global/support/) (regional recovery and service guidance).
 - [Xiaomi bootloader safety guidance](https://www.mi.com/uk/support/faq/details/KA-533394/) (verify current regional applicability).
 - [Android Verified Boot](https://source.android.com/docs/security/features/verifiedboot).
+- [Tanzanite upstream commit review (2026-12-20)](docs/UPSTREAM-TANZANITE-REVIEW-2026-12-20.md) records recent device-tree and firmware changes. The reviewed commits are research references only and do not establish a recovery or unlock route.
 - Reddit and XDA are community discovery sources only; validate instructions and artifacts against exact-device evidence.
 
 ## License
